@@ -35,8 +35,3 @@
 
     git clone URL_do_git -> clona o repositorio do github
 
-    git push -u origin main -> envia para o git os arquivos da minha branch main
-
-8- comando pull
-
-    git pull origin -> atualiza meu repositorio local para o repositorio do github mais recente
